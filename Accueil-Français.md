@@ -3,7 +3,7 @@
 ## Débuter avec HAY
 > Section en cours d'édition
 ### Installer HAY sur votre PC
-1. Introduction
+1. [Introduction](https://github.com/ProjectOM/HAY/wiki/Introduction-Fran%C3%A7ais)
 1. Installation
    * Installation sur Linux
    * Installation sur Mac OS X
