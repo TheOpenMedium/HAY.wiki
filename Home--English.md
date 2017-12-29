@@ -6,6 +6,8 @@
 1. Introduction
 1. Install
    * Installation on Linux
+      * Manually
+      * With Xampp
    * Installation on Mac OS X
    * Installation on Windows
 1. Configuration
