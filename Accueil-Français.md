@@ -4,8 +4,8 @@
 > Section en cours d'édition
 ### Installer HAY sur votre PC
 1. [Introduction](https://github.com/ProjectOM/HAY/wiki/Introduction-Fran%C3%A7ais)
-1. Installation
-   * Installation sur Linux
+1. [Installation](https://github.com/ProjectOM/HAY/wiki/Installation-Fran%C3%A7ais)
+   * [Installation sur Linux](https://github.com/ProjectOM/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
       * Manuellement
       * Avec Xampp
    * Installation sur Mac OS X
