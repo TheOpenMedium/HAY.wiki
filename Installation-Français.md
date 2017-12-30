@@ -1,6 +1,6 @@
 * [Article Précédent](https://github.com/ProjectOM/HAY/wiki/Introduction-Fran%C3%A7ais)
 # Installation
 L'installation de l'environnement adéquat pour HAY dépens de votre système d'exploitation, veuillez suivre une de ces leçons :
-* [Installation sur Linux]()
+* [Installation sur Linux](https://github.com/ProjectOM/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
 * [Installation sur Mac OS X]()
 * [Installation sur Windows]()
