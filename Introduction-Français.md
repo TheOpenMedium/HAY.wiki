@@ -4,4 +4,4 @@ HAY est un réseau social Open Source. Chacun peut l'installer sur son ordinateu
 
 ### Pourquoi installer HAY sur mon PC ?
 Que ce soit pour attiser votre curiosité, contribuer à cet ambitieux projet, pour le tester dans le but de nous donner votre avis ou encore utiliser notre code pour enrichir votre projet, nous allons au cours de ce chapitre vous apprendre à mettre en place l'environnement adéquat pour le faire marcher !
-* [Article Suivant]()
+* [Article Suivant](https://github.com/ProjectOM/HAY/wiki/Installation-Fran%C3%A7ais)
