@@ -19,7 +19,7 @@ C'est bien que de l'installer, manque plus que de le lancer ! Pour ça rien de p
 
 > Utilisez la commande "stop"... pour stopper le fonctionnement !
 
-Maintenant, si vous allez à l'adresse [localhost/](http://localhost/) une page d'accueil devrais s'afficher, cela veut dire que l'installation est réussite, sinon, il y a eu un problème, ouvrez donc une issue dans notre projet ! On vous aidera, promis !
+Maintenant, si vous allez à l'adresse [localhost/](http://localhost/) une page d'accueil devrais s'afficher, cela veut dire que l'installation est réussie, sinon, il y a eu un problème, ouvrez donc une issue dans notre projet ! On vous aidera, promis !
 ## 2. Installer Composer
 Enfin, nous avons installé le serveur web ! Maintenant, il faut juste installer un petit programme de gestion de dépendances ! Allez [ici](https://getcomposer.org/download/) et suivez les instructions à la lettre en copiant les lignes dans votre terminal !
 ## 3. Installer Git
