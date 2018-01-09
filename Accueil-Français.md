@@ -7,7 +7,7 @@
 1. [Installation](https://github.com/ProjectOM/HAY/wiki/Installation-Fran%C3%A7ais)
    * [Installation sur Linux](https://github.com/ProjectOM/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
       * Manuellement
-      * Avec Xampp
+      * [Avec Xampp](https://github.com/ProjectOM/HAY/wiki/Xampp-Fran%C3%A7ais)
    * Installation sur Mac OS X
    * Installation sur Windows
 1. Configuration
