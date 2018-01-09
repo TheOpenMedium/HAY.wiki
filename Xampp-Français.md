@@ -22,6 +22,10 @@ C'est bien que de l'installer, manque plus que de le lancer ! Pour ça rien de p
 Maintenant, si vous allez à l'adresse [localhost/](http://localhost/) une page d'accueil devrais s'afficher, cela veut dire que l'installation est réussie, sinon, il y a eu un problème, ouvrez donc une issue dans notre projet ! On vous aidera, promis !
 ## 2. Installer Composer
 Enfin, nous avons installé le serveur web ! Maintenant, il faut juste installer un petit programme de gestion de dépendances ! Allez [ici](https://getcomposer.org/download/) et suivez les instructions à la lettre en copiant les lignes dans votre terminal !
+Puis tapez cette commande :
+
+    # sudo mv composer.phar /usr/bin/composer
+
 ## 3. Installer Git
 Je me doute que si vous utilisez GitHub, vous utilisez sûrement Git, mais bon, au doute, je vous apprend à installer Git ! Il vous faut juste lancer la commande correspondante à votre distribution [ici](https://git-scm.com/download/linux) ! C'est facile, hein ?
 > Notez qu'il faut être en super utilisateur dans la plupart des distribution pour exécuter les commandes !
