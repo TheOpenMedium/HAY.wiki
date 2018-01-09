@@ -27,6 +27,7 @@ Puis tapez cette commande :
 
     # sudo mv composer.phar /usr/bin/composer
 
+Vous pouvez aussi installer composer grâce à votre gestionnaire de paquet, ce que nous conseillons !
 ## 3. Installer Git
 Je me doute que si vous utilisez GitHub, vous utilisez sûrement Git, mais bon, au doute, je vous apprend à installer Git ! Il vous faut juste lancer la commande correspondante à votre distribution [ici](https://git-scm.com/download/linux) ! C'est facile, hein ?
 > Notez qu'il faut être en super utilisateur dans la plupart des distribution pour exécuter les commandes !
