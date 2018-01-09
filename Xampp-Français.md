@@ -25,6 +25,44 @@ Enfin, nous avons installé le serveur web ! Maintenant, il faut juste installer
 ## 3. Installer Git
 Je me doute que si vous utilisez GitHub, vous utilisez sûrement Git, mais bon, au doute, je vous apprend à installer Git ! Il vous faut juste lancer la commande correspondante à votre distribution [ici](https://git-scm.com/download/linux) ! C'est facile, hein ?
 > Notez qu'il faut être en super utilisateur dans la plupart des distribution pour exécuter les commandes !
-## 4. Installer Symfony
-## 5. Ajouter le projet
-## 6. Quelques astuces sympatiques
+## 4. Téléchargez le projet
+Copiez ces commandes :
+
+    $ cd /opt/lampp/htdocs/ # Changer /opt/lampp par votre chemin si vous n'avez pas utilisé celui par défaut !
+    $ git clone https://github.com/ProjectOM/HAY.git
+
+C'est tout 😄 !
+## 5. Installer les dépendances
+Maintenant, on vas utiliser composer pour installer les dépendances en écrivant ceci :
+
+    $ cd /opt/lampp/htdocs/HAY/
+    $ composer install
+
+Ça devrait prendre un peut de temps, mais après ça Symfony est près à être utilisez, pour lancer le serveur Symfony, écrivez ceci... Pourquoi, vous me regardez comme ça ? Pourquoi on a fait tout ça si c'est pour lancer un serveur Symfony ? Pour une raison simple, installer PHP, MariaDB (ou MySQL si vous préférez) et Apache facilement pardi ! Mais utiliser un serveur Symfony est quand même préférable ! Bon, tapez ceci maintenant :
+
+    $ cd /opt/lampp/htdocs/HAY/
+    $ php bin/console server:run
+
+Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl + c` (`command + c` si vous avez un clavier Mac). Sinon, ouvrez une issue, on vous aidera !
+
+> Vous pouvez aussi aller maintenant à [localhost:8000/](http://localhost:8000/) pour voir le projet, mais vous devriez tomber sur une magnifique exception ! Pourquoi ? Parce que, nous avons toujours pas configuré Symfony, on va voir ça maintenant !
+## 6. Quelques astuces sympathiques
+> Toujours en cours d'édition !
+### Vous pouvez créer un raccourcis pour lancer le serveur web !
+Pour ça, allez à `usr/share/applications` et créez un nouveau fichier avec l'extension `.desktop` et éditez-le pour copier ces lignes :
+
+    [Desktop Entry]
+    Categories=Network;Development;
+    Exec=php /opt/lampp/htdocs/HAY/bin/console server:run
+    Path=/opt/lampp/htdocs/HAY/
+    Icon=/opt/lampp/htdocs/HAY/public/ressources/HAYlogo.png
+    Terminal=false
+    Type=Application
+    Name=HAY
+    Comment=HAY Project
+
+> Si vous avez choisis un autre chemin pour installer votre Xampp, modifiez /opt/lampp/ par votre chemin !
+
+> Si vous voulez lancer Xampp à la place du serveur web de Symfony, changez Exec par la commande `/opt/lampp/lampp start`, Path par `/opt/lampp/`, Icon par le chemin vars une icône de Xampp que vous pouvez télécharger [ici](https://d16zszyyqlzz6z.cloudfront.net/images/favicon-18f9bd42.png).
+
+Rendez-vous maintenant dans votre menu comme pour lancer une application, et surprise ! Il y a une "application" HAY qui lance le serveur web ! PS: HAY est situé dans les sous-menu "Internet" et "Programmation" / "Développement".
