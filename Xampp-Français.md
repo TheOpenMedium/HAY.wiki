@@ -69,7 +69,7 @@ Pour ça, allez à `usr/share/applications` et créez un nouveau fichier avec l'
 
 > Si vous avez choisis un autre chemin pour installer votre Xampp, modifiez /opt/lampp/ par votre chemin !
 
-> Si vous voulez lancer Xampp à la place du serveur web de Symfony, changez Exec par la commande `/opt/lampp/lampp start`, Path par `/opt/lampp/`, Icon par le chemin vars une icône de Xampp que vous pouvez télécharger [ici](https://d16zszyyqlzz6z.cloudfront.net/images/favicon-18f9bd42.png).
+> Si vous voulez lancer Xampp à la place du serveur web de Symfony, changez Exec par la commande `/opt/lampp/lampp start`, Path par `/opt/lampp/`, Icon par le chemin vers une icône de Xampp que vous pouvez télécharger [ici](https://d16zszyyqlzz6z.cloudfront.net/images/favicon-18f9bd42.png).
 
 Rendez-vous maintenant dans votre menu comme pour lancer une application, et surprise ! Il y a une "application" HAY qui lance le serveur web ! PS: HAY est situé dans les sous-menu "Internet" et "Programmation" / "Développement".
 * [Article Suivant]()
