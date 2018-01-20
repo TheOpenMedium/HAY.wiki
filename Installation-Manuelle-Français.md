@@ -19,6 +19,8 @@ Exécuter ces commandes !
     # apt-get install apache2 php mariadb-server libapache2-mod-php php-mysql # MariaDB est une copie libre de MySQL après son rachat par Oracle, il est compatible à 99% avec MySQL
 
 Astuce : Vous pouvez changer le mot de passe de votre root grâce à `# /usr/bin/mysqladmin -u root password 'votre-nouveau-mot-de-passe'` !
+
+Voilà 😄 ! Votre chemin est /var/www/html !
 ### Les distributions Fedora
 > Attention ! Si votre machine s'appelle "localhost" changez son nom par cette commande `# hostnamectl set-hostname <nom_machine>`
 
@@ -27,6 +29,7 @@ Astuce : Vous pouvez changer le mot de passe de votre root grâce à `# /usr/bin
     # systemctl start php-fpm.service
     # systemctl restart httpd.service
 
+Voilà 😄 ! Votre chemin est /var/www/html !
 ### Les distributions Slackware
 > Cette section est vide, nous avons pas retrouvé de documentation officiel de Slackware, si vous savez installer vous même le serveur web, faites-le et ça serait gentil de nous aider à compléter cette section ! Sinon, nous vous conseillons d'installer Xampp ou de trouver un tutoriel !
 ### Autres distributions
