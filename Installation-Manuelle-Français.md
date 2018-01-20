@@ -9,6 +9,8 @@ J'ai placé Ubuntu à part parce que c'est particulièrement facile !
     # apt-get update
     # apt-get install lamp-server^
 
+Astuce : Vous pouvez changer le mot de passe de votre root grâce à `# /usr/bin/mysqladmin -u root password 'votre-nouveau-mot-de-passe'` !
+
 Voilà 😄 ! Votre chemin est /var/www/html !
 ### Les distributions Debian
 > Ça n'a pas été testé, et je ne suis pas sûr que ça marche, merci de me le confirmer dans les issues !
