@@ -2,6 +2,31 @@
 * [Article Précédent](https://github.com/ProjectOM/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
 # Installation Manuelle
 ## 1. Installer le serveur web
+> Attention !!! Les chemins donnés peuvent-être différent !!! Vérifiez l'existence du dossier, si c'est pas le bon, changer le chemin (Dans mes recherches j'ai trouvé des "apache2-default" et autre, j'ai même vu des cas où y a pas de dossier, dans ce cas, c'est /var/www tout court).
+### Le cas Ubuntu
+J'ai placé Ubuntu à part parce que c'est particulièrement facile !
+
+    # apt-get update
+    # apt-get install lamp-server^
+
+Voilà 😄 ! Votre chemin est /var/www/html !
+### Les distributions Debian
+> Ça n'a pas été testé, et je ne suis pas sûr que ça marche, merci de me le confirmer dans les issues !
+
+Exécuter ces commandes !
+
+    # apt-get update
+    # apt-get install apache2 php mariadb-server libapache2-mod-php php-mysql # MariaDB est une copie libre de MySQL après son rachat par Oracle, il est compatible à 99% avec MySQL
+
+Astuce : Vous pouvez changer le mot de passe de votre root grâce à `# /usr/bin/mysqladmin -u root password 'votre-nouveau-mot-de-passe'` !
+### Les distributions Fedora
+> Attention ! Si votre machine s'appelle "localhost" changez son nom par cette commande `# hostnamectl set-hostname <nom_machine>`
+
+    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded
+    $ mysql_secure_installation # Pas obligatoire mais conseillé pour des raisons de sécurité !
+    # systemctl start php-fpm.service
+    # systemctl restart httpd.service
+
 ## 2. Installer Composer
 Enfin, nous avons installé le serveur web ! Maintenant, il faut juste installer un petit programme de gestion de dépendances ! Allez [ici](https://getcomposer.org/download/) et suivez les instructions à la lettre en copiant les lignes dans votre terminal !
 
@@ -35,13 +60,14 @@ Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl
 
 > Vous pouvez aussi aller maintenant à [localhost:8000/](http://localhost:8000/) pour voir le projet, mais vous devriez tomber sur une magnifique exception ! Pourquoi ? Parce que, nous avons toujours pas configuré Symfony, on va voir ça maintenant !
 ## 6. Quelques astuces sympathiques
-> Toujours en cours d'édition !
+> Ajoutez vos astuces en ouvrant une issue 👍 !
 ### Lancer le serveur web au démarrage
 > Testé uniquement sous Fedora, mais étant donné que ce sont des commandes UNIX, ça ne devrais pas poser de problèmes. Veuillez nous le confirmer en ouvrant une issue pour supprimer ce message.
 
 Exécutez ces commandes :
 
     # systemctl enable httpd.service
+    # systemctl enable mariadb.service # Ou mysql.service si vous avez MySQL d'installé comme avec le cas d'Ubuntu
 
 C'est tout !
 ### Vous pouvez créer un raccourcis pour lancer le serveur web !
