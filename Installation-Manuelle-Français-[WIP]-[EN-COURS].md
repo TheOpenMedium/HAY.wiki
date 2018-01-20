@@ -22,11 +22,12 @@ Astuce : Vous pouvez changer le mot de passe de votre root grâce à `# /usr/bin
 ### Les distributions Fedora
 > Attention ! Si votre machine s'appelle "localhost" changez son nom par cette commande `# hostnamectl set-hostname <nom_machine>`
 
-    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded
+    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysql php-pdo
     $ mysql_secure_installation # Pas obligatoire mais conseillé pour des raisons de sécurité !
     # systemctl start php-fpm.service
     # systemctl restart httpd.service
 
+### Les distributions Slackware
 ## 2. Installer Composer
 Enfin, nous avons installé le serveur web ! Maintenant, il faut juste installer un petit programme de gestion de dépendances ! Allez [ici](https://getcomposer.org/download/) et suivez les instructions à la lettre en copiant les lignes dans votre terminal !
 
