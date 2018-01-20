@@ -36,6 +36,14 @@ Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl
 > Vous pouvez aussi aller maintenant à [localhost:8000/](http://localhost:8000/) pour voir le projet, mais vous devriez tomber sur une magnifique exception ! Pourquoi ? Parce que, nous avons toujours pas configuré Symfony, on va voir ça maintenant !
 ## 6. Quelques astuces sympathiques
 > Toujours en cours d'édition !
+### Lancer le serveur web au démarrage
+> Testé uniquement sous Fedora, mais étant donné que ce sont des commandes UNIX, ça ne devrais pas poser de problèmes. Veuillez nous le confirmer en ouvrant une issue pour supprimer ce message.
+
+Exécutez ces commandes :
+
+    # systemctl enable httpd.service
+
+C'est tout !
 ### Vous pouvez créer un raccourcis pour lancer le serveur web !
 Pour ça, allez à `usr/share/applications` et créez un nouveau fichier avec l'extension `.desktop` et éditez-le pour copier ces lignes :
 
