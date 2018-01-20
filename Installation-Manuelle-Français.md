@@ -28,6 +28,9 @@ Astuce : Vous pouvez changer le mot de passe de votre root grâce à `# /usr/bin
     # systemctl restart httpd.service
 
 ### Les distributions Slackware
+> Cette section est vide, nous avons pas retrouvé de documentation officiel de Slackware, si vous savez installer vous même le serveur web, faites-le et ça serait gentil de nous aider à compléter cette section ! Sinon, nous vous conseillons d'installer Xampp ou de trouver un tutoriel !
+### Autres distributions
+Veuillez vous référer à la documentation officiel de votre distribution, si elle n'existe pas, cherchez des tutoriels ou ouvrez une issue, on essaiera de vous aider !
 ## 2. Installer Composer
 Enfin, nous avons installé le serveur web ! Maintenant, il faut juste installer un petit programme de gestion de dépendances ! Allez [ici](https://getcomposer.org/download/) et suivez les instructions à la lettre en copiant les lignes dans votre terminal !
 
