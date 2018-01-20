@@ -53,7 +53,7 @@ Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl
 
 > Vous pouvez aussi aller maintenant à [localhost:8000/](http://localhost:8000/) pour voir le projet, mais vous devriez tomber sur une magnifique exception ! Pourquoi ? Parce que, nous avons toujours pas configuré Symfony, on va voir ça maintenant !
 ## 6. Quelques astuces sympathiques
-> Toujours en cours d'édition !
+> Ajoutez vos astuces en ouvrant une issue 👍 !
 ### Vous pouvez créer un raccourcis pour lancer le serveur web !
 Pour ça, allez à `usr/share/applications` et créez un nouveau fichier avec l'extension `.desktop` et éditez-le pour copier ces lignes :
 
