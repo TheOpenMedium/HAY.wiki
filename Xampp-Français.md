@@ -1,5 +1,5 @@
 > En cas de problème pendant l'installation, ouvrez une issue !
-* [Article Précédent](https://github.com/ProjectOM/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
+* [Article Précédent](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
 # Installation avec Xampp
 ## 1. Installer Xampp
 ### Télécharger Xampp
@@ -35,7 +35,7 @@ Je me doute que si vous utilisez GitHub, vous utilisez sûrement Git, mais bon, 
 Copiez ces commandes :
 
     $ cd /opt/lampp/htdocs/ # Changer /opt/lampp par votre chemin si vous n'avez pas utilisé celui par défaut !
-    $ git clone https://github.com/ProjectOM/HAY.git
+    $ git clone https://github.com/TheOpenMedium/HAY.git
 
 C'est tout 😄 !
 ## 5. Installer les dépendances
