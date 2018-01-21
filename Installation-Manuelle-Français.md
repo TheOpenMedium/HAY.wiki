@@ -1,5 +1,5 @@
 > En cas de problème pendant l'installation, ouvrez une issue !
-* [Article Précédent](https://github.com/ProjectOM/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
+* [Article Précédent](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
 # Installation Manuelle
 ## 1. Installer le serveur web
 > Attention !!! Les chemins donnés peuvent-être différent !!! Vérifiez l'existence du dossier, si c'est pas le bon, changer le chemin (Dans mes recherches j'ai trouvé des "apache2-default" et autre, j'ai même vu des cas où y a pas de dossier, dans ce cas, c'est /var/www tout court).
@@ -51,7 +51,7 @@ Je me doute que si vous utilisez GitHub, vous utilisez sûrement Git, mais bon, 
 Copiez ces commandes :
 
     $ cd /<directory>/ # Changez <directory> par votre chemin !
-    $ git clone https://github.com/ProjectOM/HAY.git
+    $ git clone https://github.com/TheOpenMedium/HAY.git
 
 C'est tout 😄 !
 ## 5. Installer les dépendances
