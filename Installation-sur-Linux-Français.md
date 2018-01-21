@@ -1,4 +1,4 @@
-* [Article Précédent](https://github.com/ProjectOM/HAY/wiki/Installation-Fran%C3%A7ais)
+* [Article Précédent](https://github.com/TheOpenMedium/HAY/wiki/Installation-Fran%C3%A7ais)
 # Installation sur Linux
 Vous êtes prêt à installer HAY ? Juste une étape à effectuer, et vous serez bon !
 ## Être ou ne pas être ? Xampp ou installation manuelle ? Tel est la question !
@@ -23,5 +23,5 @@ Pour cela il y a deux façons de s'y prendre ! Manuellement ou avec Xampp ! Quel
 \+ Plus ergonomique
 ## Mais j'ai déjà installé tout ça !
 Si c'est le cas, qu'importe le choix, cliquez sur un lien, et rendez-vous à la fin (#ViveLesRimes :p !) de l'installation de l'un des deux environnements où vous trouverez la suite des instructions !
-* [Manuellement](https://github.com/ProjectOM/HAY/wiki/Installation-Manuelle-Fran%C3%A7ais)
-* [Avec Xampp](https://github.com/ProjectOM/HAY/wiki/Xampp-Fran%C3%A7ais)
+* [Manuellement](https://github.com/TheOpenMedium/HAY/wiki/Installation-Manuelle-Fran%C3%A7ais)
+* [Avec Xampp](https://github.com/TheOpenMedium/HAY/wiki/Xampp-Fran%C3%A7ais)
