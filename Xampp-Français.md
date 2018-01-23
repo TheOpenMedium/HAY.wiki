@@ -49,9 +49,9 @@ Maintenant, on vas utiliser composer pour installer les dépendances en écrivan
     $ cd /opt/lampp/htdocs/HAY/
     $ php bin/console server:run
 
-Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl + c` (`command + c` si vous avez un clavier Mac). Sinon, ouvrez une issue, on vous aidera !
+Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl + c`. Sinon, ouvrez une issue, on vous aidera !
 
-> Vous pouvez aussi aller maintenant à [localhost:8000/](http://localhost:8000/) pour voir le projet, mais vous devriez tomber sur une magnifique exception ! Pourquoi ? Parce que, nous avons toujours pas configuré Symfony, on va voir ça maintenant !
+> Vous pouvez aussi aller maintenant à [localhost:8000/](http://localhost:8000/) pour voir le projet, mais vous devriez tomber sur une magnifique exception en explorant un peu ! Pourquoi ? Parce que, nous avons toujours pas configuré Symfony, on va voir ça maintenant !
 ## 6. Quelques astuces sympathiques
 > Ajoutez vos astuces en ouvrant une issue 👍 !
 ### Vous pouvez créer un raccourcis pour lancer le serveur web !
