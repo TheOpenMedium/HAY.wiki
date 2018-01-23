@@ -23,7 +23,7 @@ Exécuter ces commandes !
 Astuce : Vous pouvez changer le mot de passe de votre root grâce à `# /usr/bin/mysqladmin -u root password 'votre-nouveau-mot-de-passe'` !
 
 Voilà 😄 ! Votre chemin est /var/www/html !
-### Les distributions Fedora
+### Les distributions RedHat
 > Attention ! Si votre machine s'appelle "localhost" changez son nom par cette commande `# hostnamectl set-hostname <nom_machine>`
 
     # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysql php-pdo
