@@ -33,7 +33,7 @@ Voilà 😄 ! Votre chemin est /var/www/html !
 
 Voilà 😄 ! Votre chemin est /var/www/html !
 ### Les distributions Slackware
-> Cette section est vide, nous avons pas retrouvé de documentation officiel de Slackware, si vous savez installer vous même le serveur web, faites-le et ça serait gentil de nous aider à compléter cette section ! Sinon, nous vous conseillons d'installer Xampp ou de trouver un tutoriel !
+> Cette section est vide, nous avons pas retrouvé de documentation officiel de Slackware, si vous savez installer vous même le serveur web, faites-le et ce serait gentil de nous aider à compléter cette section ! Sinon, nous vous conseillons d'installer Xampp ou de trouver un tutoriel !
 ### Autres distributions
 Veuillez vous référer à la documentation officiel de votre distribution, si elle n'existe pas, cherchez des tutoriels ou ouvrez une issue, on essaiera de vous aider !
 ## 2. Installer Composer
