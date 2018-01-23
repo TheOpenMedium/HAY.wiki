@@ -8,7 +8,7 @@ Nous allons commencer par installer le serveur web (nous installons Apache ici, 
 Vous vous trouvez donc avec un fichier .run, curieuse extension, n'est-ce pas ? Pour lancer l'installateur, ouvrez le terminal de votre distribution / environnement graphique et tapez ceci :
 
     $ cd # Chemin du dossier où se trouve le fichier .run
-    $ sudo ./xampp-linux-x64-XXX-0-installer.run # Remplacez XXX par votre version de Xampp
+    # ./xampp-linux-x64-XXX-0-installer.run # Remplacez XXX par votre version de Xampp
 
 Puis, installez Xampp, en spécifiant quoi et où installer, je vous recommande de tout installer et de laisser le chemin d'installation par défaut !
 ### Lancer Xampp
@@ -25,7 +25,7 @@ Enfin, nous avons installé le serveur web ! Maintenant, il faut juste installer
 
 Puis tapez cette commande :
 
-    # sudo mv composer.phar /usr/bin/composer
+    # mv composer.phar /usr/bin/composer
 
 Vous pouvez aussi installer composer grâce à votre gestionnaire de paquet, ce que je conseille !
 ## 3. Installer Git
