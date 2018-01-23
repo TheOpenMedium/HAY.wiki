@@ -15,4 +15,39 @@ Enfin, nous avons installé le serveur web ! Maintenant, il faut juste installer
 
 Puis tapez cette commande :
 
-    # mv composer.phar /usr/bin/composer # Si vous avez une erreur, faites un 'mkdir -p /usr/bin' puis répétez la commande !
+    # mv composer.phar /usr/local/bin/composer # Si vous avez une erreur, faites un 'mkdir -p /usr/local/bin' puis répétez la commande !
+
+Voilà !
+## 3. Installer Git
+Je me doute que si vous utilisez GitHub, vous utilisez sûrement Git, mais bon, au doute, je vous apprend à installer Git ! Il vous faut juste télécharger [ici](https://git-scm.com/download/mac) l'installateur, de le lancer, et puis c'est tout 😄 !
+
+Ah ! Si ! Juste au cas où, testez cette commande :
+
+    $ git
+
+Si une liste de commande s'affiche, tout va bien ! mais si ce message s'affiche 'The "git" command requires the command line developer tools. Would you like to install the tools now?' ou quelque chose dans le genre, répondez par non, et exécutez cette commande :
+
+    # mv /usr/bin/git /usr/bin/git-system
+
+Puis retestez la commande, si ça marche pas, posez-nous votre problème dans les issues 😉 !
+## 4. Téléchargez le projet
+Copiez ces commandes :
+
+    $ cd /Applications/MAMP/htdocs/
+    $ git clone https://github.com/TheOpenMedium/HAY.git
+
+C'est tout 😄 !
+## 5. Installer les dépendances
+Maintenant, on vas utiliser composer pour installer les dépendances en écrivant ceci :
+
+    $ cd /Applications/MAMP/htdocs/HAY/
+    $ composer install
+
+Ça devrait prendre un peut de temps, mais après ça Symfony est près à être utilisez, pour lancer le serveur Symfony, écrivez ceci... Pourquoi, vous me regardez comme ça ? Pourquoi on a fait tout ça si c'est pour lancer un serveur Symfony ? Pour une raison simple, installer PHP, MariaDB (ou MySQL si vous préférez) et Apache facilement pardi ! Mais utiliser un serveur Symfony est quand même préférable ! Bon, tapez ceci maintenant :
+
+    $ cd /Applications/MAMP/htdocs/HAY/
+    $ php bin/console server:run
+
+Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl + c` (`command + c` si vous avez un clavier Mac). Sinon, ouvrez une issue, on vous aidera !
+
+> Vous pouvez aussi aller maintenant à [localhost:8000/](http://localhost:8000/) pour voir le projet, mais vous devriez tomber sur une magnifique exception ! Pourquoi ? Parce que, nous avons toujours pas configuré Symfony, on va voir ça maintenant !
