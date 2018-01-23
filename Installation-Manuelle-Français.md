@@ -41,7 +41,7 @@ Enfin, nous avons installé le serveur web ! Maintenant, il faut juste installer
 
 Puis tapez cette commande :
 
-    # sudo mv composer.phar /usr/bin/composer
+    # mv composer.phar /usr/bin/composer
 
 Vous pouvez aussi installer composer grâce à votre gestionnaire de paquet, ce que je conseille !
 ## 3. Installer Git
