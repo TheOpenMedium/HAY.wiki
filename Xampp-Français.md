@@ -31,7 +31,7 @@ Vous pouvez aussi installer composer grâce à votre gestionnaire de paquet, ce 
 ## 3. Installer Git
 Je me doute que si vous utilisez GitHub, vous utilisez sûrement Git, mais bon, au doute, je vous apprend à installer Git ! Il vous faut juste lancer la commande correspondante à votre distribution [ici](https://git-scm.com/download/linux) ! C'est facile, hein ?
 > Notez qu'il faut être en super utilisateur dans la plupart des distribution pour exécuter les commandes !
-## 4. Téléchargez le projet
+## 4. Télécharger le projet
 Copiez ces commandes :
 
     $ cd /opt/lampp/htdocs/ # Changer /opt/lampp par votre chemin si vous n'avez pas utilisé celui par défaut !
