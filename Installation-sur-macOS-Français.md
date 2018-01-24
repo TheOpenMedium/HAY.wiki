@@ -30,7 +30,7 @@ Si une liste de commande s'affiche, tout va bien ! mais si ce message s'affiche 
     # mv /usr/bin/git /usr/bin/git-system
 
 Puis retestez la commande, si ça marche pas, posez-nous votre problème dans les issues 😉 !
-## 4. Téléchargez le projet
+## 4. Télécharger le projet
 Copiez ces commandes :
 
     $ cd /Applications/MAMP/htdocs/
