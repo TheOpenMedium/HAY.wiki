@@ -28,12 +28,12 @@ Pour ça, ouvrez votre terminal en appuyant sur votre touche "Windows" puis en t
 
 C'est tout 😄 !
 ## 5. Installer les dépendances
-Maintenant, on vas utiliser Composer pour installer les dépendances en écrivant ceci :
+Maintenant, on vas utiliser Composer pour installer les dépendances en écrivant ceci dans le terminal :
 
     cd C:\xampp/htdocs/HAY/
     composer install
 
-Ça devrait prendre un peut de temps, mais après ça Symfony est près à être utilisez, pour lancer le serveur Symfony, écrivez ceci... Pourquoi, vous me regardez comme ça ? Pourquoi on a fait tout ça si c'est pour lancer un serveur Symfony ? Pour une raison simple, installer PHP, MySQL et Apache facilement pardi ! Mais utiliser un serveur Symfony est quand même préférable ! Bon, tapez ceci maintenant :
+Ça devrait prendre un peut de temps, mais après ça Symfony est près à être utilisez, pour lancer le serveur Symfony, écrivez ceci... Pourquoi, vous me regardez comme ça ? Pourquoi on a fait tout ça si c'est pour lancer un serveur Symfony ? Pour une raison simple, installer PHP, MySQL et Apache facilement pardi ! Mais utiliser un serveur Symfony est quand même préférable ! Bon, tapez maintenant ceci dans le terminal :
 
     cd C:\xampp/htdocs/HAY/
     ../../php/php.exe bin/console server:run
