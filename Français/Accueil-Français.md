@@ -2,6 +2,7 @@
 
 ## Débuter avec HAY
 > Section en cours d'édition
+
 ### Installer HAY sur votre PC
 1. [Introduction](https://github.com/TheOpenMedium/HAY/wiki/Introduction-Fran%C3%A7ais)
 1. [Installation](https://github.com/TheOpenMedium/HAY/wiki/Installation-Fran%C3%A7ais)

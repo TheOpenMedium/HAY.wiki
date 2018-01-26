@@ -1,5 +1,7 @@
 > En cas de problème pendant l'installation, ouvrez une issue !
+
 * [Article Précédent](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
+
 # Installation avec Xampp
 ## 1. Installer Xampp
 ### Télécharger Xampp
@@ -31,6 +33,7 @@ Vous pouvez aussi installer composer grâce à votre gestionnaire de paquet, ce 
 ## 3. Installer Git
 Je me doute que si vous utilisez GitHub, vous utilisez sûrement Git, mais bon, au doute, je vous apprend à installer Git ! Il vous faut juste lancer la commande correspondante à votre distribution [ici](https://git-scm.com/download/linux) ! C'est facile, hein ?
 > Notez qu'il faut être en super utilisateur dans la plupart des distribution pour exécuter les commandes !
+
 ## 4. Télécharger le projet
 Copiez ces commandes :
 
@@ -52,8 +55,10 @@ Maintenant, on vas utiliser composer pour installer les dépendances en écrivan
 Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl + c`. Sinon, ouvrez une issue, on vous aidera !
 
 > Vous pouvez aussi aller maintenant à [localhost:8000/](http://localhost:8000/) pour voir le projet, mais vous devriez tomber sur une magnifique exception en explorant un peu ! Pourquoi ? Parce que, nous avons toujours pas configuré Symfony, on va voir ça maintenant !
+
 ## 6. Quelques astuces sympathiques
 > Ajoutez vos astuces en ouvrant une issue 👍 !
+
 ### Vous pouvez créer un raccourcis pour lancer le serveur web !
 Pour ça, allez à `usr/share/applications` et créez un nouveau fichier avec l'extension `.desktop` et éditez-le pour copier ces lignes :
 

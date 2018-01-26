@@ -1,8 +1,11 @@
 > En cas de problème pendant l'installation, ouvrez une issue !
+
 * [Article Précédent](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
+
 # Installation Manuelle
 ## 1. Installer le serveur web
 > Attention !!! Les chemins donnés peuvent-être différent !!! Vérifiez l'existence du dossier, si c'est pas le bon, changer le chemin (Dans mes recherches j'ai trouvé des "apache2-default" et autre, j'ai même vu des cas où y a pas de dossier, dans ce cas, c'est /var/www tout court).
+
 ### Le cas Ubuntu
 J'ai placé Ubuntu à part parce que c'est particulièrement facile !
 
@@ -34,6 +37,7 @@ Voilà 😄 ! Votre chemin est /var/www/html !
 Voilà 😄 ! Votre chemin est /var/www/html !
 ### Les distributions Slackware
 > Cette section est vide, nous avons pas retrouvé de documentation officiel de Slackware, si vous savez installer vous même le serveur web, faites-le et ce serait gentil de nous aider à compléter cette section ! Sinon, nous vous conseillons d'installer Xampp ou de trouver un tutoriel !
+
 ### Autres distributions
 Veuillez vous référer à la documentation officiel de votre distribution, si elle n'existe pas, cherchez des tutoriels ou ouvrez une issue, on essaiera de vous aider !
 ## 2. Installer Composer
@@ -47,6 +51,7 @@ Vous pouvez aussi installer composer grâce à votre gestionnaire de paquet, ce 
 ## 3. Installer Git
 Je me doute que si vous utilisez GitHub, vous utilisez sûrement Git, mais bon, au doute, je vous apprend à installer Git ! Il vous faut juste lancer la commande correspondante à votre distribution [ici](https://git-scm.com/download/linux) ! C'est facile, hein ?
 > Notez qu'il faut être en super utilisateur dans la plupart des distribution pour exécuter les commandes !
+
 ## 4. Télécharger le projet
 Copiez ces commandes :
 
@@ -68,8 +73,10 @@ Maintenant, on vas utiliser composer pour installer les dépendances en écrivan
 Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl + c`. Sinon, ouvrez une issue, on vous aidera !
 
 > Vous pouvez aussi aller maintenant à [localhost:8000/](http://localhost:8000/) pour voir le projet, mais vous devriez tomber sur une magnifique exception en explorant un peu ! Pourquoi ? Parce que, nous avons toujours pas configuré Symfony, on va voir ça maintenant !
+
 ## 6. Quelques astuces sympathiques
 > Ajoutez vos astuces en ouvrant une issue 👍 !
+
 ### Lancer le serveur web au démarrage
 > Testé uniquement sous Fedora, mais étant donné que ce sont des commandes UNIX, ça ne devrais pas poser de problèmes. Veuillez nous le confirmer en ouvrant une issue pour supprimer ce message.
 

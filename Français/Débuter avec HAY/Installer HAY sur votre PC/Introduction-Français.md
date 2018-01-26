@@ -1,4 +1,5 @@
 * [Article Précédent](https://github.com/TheOpenMedium/HAY/wiki/Accueil-Fran%C3%A7ais)
+
 # Introduction
 HAY est un réseau social Open Source. Chacun peut l'installer sur son ordinateur, le modifier et contribuer à l'améliorer. Notre objectif est de fournir une alternative libre, respectueuse de la vie privée et qui ne vous espionne pas face aux réseaux sociaux habituels.
 

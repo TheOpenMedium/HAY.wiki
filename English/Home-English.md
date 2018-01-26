@@ -2,6 +2,7 @@
 
 ## Starting with HAY
 > Work in progress section
+
 ### Install HAY on your PC
 1. Introduction
 1. Install
