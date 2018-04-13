@@ -10,7 +10,7 @@
       * [Manuellement](https://github.com/TheOpenMedium/HAY/wiki/Installation-Manuelle-Fran%C3%A7ais)
       * [Avec Xampp](https://github.com/TheOpenMedium/HAY/wiki/Xampp-Fran%C3%A7ais)
    * [Installation sur macOS](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-macOS-Fran%C3%A7ais)
-   * Installation sur Windows
+   * [Installation sur Windows](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Windows-Fran%C3%A7ais)
 1. Configuration
 
 ### Utiliser HAY
