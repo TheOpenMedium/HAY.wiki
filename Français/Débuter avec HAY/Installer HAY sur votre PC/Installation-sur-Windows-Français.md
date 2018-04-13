@@ -12,18 +12,68 @@ Pour ça, lancez l'installateur ! Puis, suivez les étapes, je vous conseille au
 
 ### Lancer Xampp
 Pour cela, c'est très simple, lancez l'application et appuyer sur le bouton "start" pour les modules suivant : "Apache" et "MySQL" ! Voilà ! Pour vérifier votre installation, c'est [ici](http://localhost/) ! Si vous avez un problème, nous vous aiderons avec plaisir dans le wiki !
-## 2. Installer Composer
-> Attention, à partir d'ici, nous n'avons toujours pas eu le temps de tester l'installation !
+### La FAP (Foire aux problèmes... Bah à quoi vous pensiez 😏 ?)
+* "Error: Apache shutdown unexpectedly." lors du premier lancement
 
+Alors, ça va vous paraître... surprenant... mais... c'est la faute de... SKYPE ! Vous ne vous y attendiez pas hein 😛 ! La version ancienne de Skype permettait de modifier ça... mais c'est plus le cas. Pour résoudre ce problème, ça va être un poil compliqué :
+
+Dans le menu de Xampp, allez dans Apache --> Config --> Apache (httpd.conf).
+
+Enfin, trouvez ces lignes :
+> Listen 80
+
+> ServerName localhost:80
+
+Pour les modifiez en, respectivement, ceci :
+> Listen 8080
+
+> ServerName localhost:8080
+
+Dans le menu de Xampp, allez dans Apache --> Config --> Apache (httpd-ssl.conf).
+
+Enfin, trouvez ces lignes :
+> Listen 443
+
+> \<VirtualHost \_default\_:443\>
+
+> ServerName localhost:443
+
+La dernière ligne peut-être différente, mais vous devrez trouver au moins "ServerName" & ":443".
+
+Pour les modifiez en, respectivement, ceci :
+> Listen 4433
+
+> \<VirtualHost \_default\_:4433\>
+
+> ServerName localhost:4433
+
+Même si la dernière ligne était différente, modifiez là comme je vous l'ai donné.
+
+
+Voilà, ça devrait marcher ! Pfiouh ! Mais vous devrez utiliser l'adresse localhost:8080 à la place de localhost tout court...
+
+## 2. Installer Composer
 Bien ! Maintenant, on va installer Composer, pour ça, téléchargez-le [ici](https://getcomposer.org/download/) ! Puis suivez les étapes de l'installateur, nous vous déconseillons de choisir le "Developer mode" et pour l'étape "Choose the command-line PHP you want to use:", appuyez sur le bouton "Browse" et rendez-vous à ce chemin de votre ordinateur :
 
     C:\xampp\php\php.exe
 
 > Si vous avez choisi un chemin différent pour l'installation de Xampp, remplacez "C:\xampp\" par votre chemin d'installation !
 
+> Si ce chemin vous est déjà proposé, alors vous n'avez rien à faire 😜 !
+
+> Si vous avez déjà PHP installé par un autre moyen... SURTOUT ne choisissez pas ce PHP, car si la version en question est trop datée, eh bah, ça ne marchera pas ! 
+
+Pour le proxy, faites ce qui vous chante, mais c'est inutile pour un utilisateur lambda.
+
+Voilà, composer est installé, pour le vérifier, ouvrez l'Invite de commandes en appuyant sur votre touche "Windows" puis en tapant "cmd", ensuite, écrivez "composer" si vous avez ça qui s'affiche :
+
+> 'composer' n’est pas reconnu en tant que commande interne
+> ou externe, un programme exécutable ou un fichier de commandes.
+
+Alors, vous n'avez pas réussi, si non, si vous avez une longue liste de commandes... alors, bingo 😄 !
 ## 3. Installer Git
 ## 4. Télécharger le projet
-Pour ça, ouvrez votre terminal en appuyant sur votre touche "Windows" puis en tapant "cmd". Enfin, copiez ces commandes :
+Pour ça, ouvrez votre l'Invite de commandes en appuyant sur votre touche "Windows" puis en tapant "cmd". Enfin, copiez ces commandes :
 
     cd C:\xampp/htdocs/ # Changer C:\xampp par votre chemin si vous n'avez pas utilisé celui par défaut !
     git clone https://github.com/TheOpenMedium/HAY.git
