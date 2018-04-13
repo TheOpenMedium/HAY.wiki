@@ -7,10 +7,10 @@
 1. Introduction
 1. Install
    * Installation on Linux
-      * Manually
-      * With Xampp
-   * Installation on Mac OS X
-   * Installation on Windows
+      * Manually ([fr](https://github.com/TheOpenMedium/HAY/wiki/Installation-Manuelle-Fran%C3%A7ais))
+      * With Xampp ([fr](https://github.com/TheOpenMedium/HAY/wiki/Xampp-Fran%C3%A7ais))
+   * Installation on Mac OS X ([fr](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-macOS-Fran%C3%A7ais))
+   * Installation on Windows ([fr](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Windows-Fran%C3%A7ais))
 1. Configuration
 
 ### Using HAY
