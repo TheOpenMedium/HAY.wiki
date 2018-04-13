@@ -4,7 +4,7 @@
 > Work in progress section
 
 ### Install HAY on your PC
-1. Introduction
+1. [Introduction](https://github.com/TheOpenMedium/HAY/wiki/Introduction-English)
 1. Install
    * Installation on Linux
       * Manually ([fr](https://github.com/TheOpenMedium/HAY/wiki/Installation-Manuelle-Fran%C3%A7ais))
