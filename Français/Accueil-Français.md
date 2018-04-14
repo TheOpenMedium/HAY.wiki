@@ -1,5 +1,7 @@
 # Bienvenue dans le wiki !
 
+1. Utiliser la documentation
+
 ## Débuter avec HAY
 > Section en cours d'édition
 
@@ -11,7 +13,30 @@
       * [Avec Xampp](https://github.com/TheOpenMedium/HAY/wiki/Xampp-Fran%C3%A7ais)
    * [Installation sur macOS](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-macOS-Fran%C3%A7ais)
    * [Installation sur Windows](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Windows-Fran%C3%A7ais)
-1. Configuration
+1. [Configuration](https://github.com/TheOpenMedium/HAY/wiki/Configuration-Fran%C3%A7ais)
+
+\# Les bonus
+1. Mettre HAY à jour
+1. Mettre votre HAY en ligne
 
 ### Utiliser HAY
 > Section en cours d'édition
+
+## Modifier HAY
+> Section en cours d'édition
+
+1. Introduction
+
+### Modifier les pages web
+
+### Modifier le design
+
+### Modifier les mails
+
+### Modifier les contrôleurs
+
+### Modifier les entités
+
+### Modifier les traductions
+
+### Modifier les test
