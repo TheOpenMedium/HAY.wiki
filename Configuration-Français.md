@@ -39,8 +39,17 @@ Vous n'avez qu'à exécuter cette ligne :
 
 > Modifiez `<directory>` par le chemin vers le dossier de HAY.
 
-Voilà ! Si vous avez ça qui s'affiche, c'est que ça marche et que vous pouvez commencer à utiliser HAY !
+Voilà ! Si vous avez ça qui s'affiche, c'est que ça marche !
 
     Created database `hay` for connection named default
+
+## 2. Schématiser la base de donnée
+Vous n'avez qu'à exécuter cette ligne :
+
+    <php_directory>/php[.exe] <directory>/HAY/bin/console doctrine:migrations:migrate
+
+> Faites comme tout à l'heure !
+
+Voilà, HAY marche ! Allez voir à [http://localhost:8000/fr/](http://localhost:8000/fr/) !
 
 * [Article Suivant](https://github.com/TheOpenMedium/HAY/wiki/Accueil-Fran%C3%A7ais)
