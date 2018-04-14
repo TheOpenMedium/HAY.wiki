@@ -11,7 +11,7 @@
       * With Xampp ([fr](https://github.com/TheOpenMedium/HAY/wiki/Xampp-Fran%C3%A7ais))
    * Installation on macOS ([fr](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-macOS-Fran%C3%A7ais))
    * Installation on Windows ([fr](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Windows-Fran%C3%A7ais))
-1. Configuration
+1. Configuration ([fr](https://github.com/TheOpenMedium/HAY/wiki/Configuration-Fran%C3%A7ais))
 
 ### Using HAY
 > Work in progress section
