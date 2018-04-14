@@ -1,5 +1,7 @@
 # Welcome to the HAY wiki!
 
+1. Use the documentation
+
 ## Starting with HAY
 > Work in progress section
 
@@ -13,5 +15,28 @@
    * Installation on Windows ([fr](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Windows-Fran%C3%A7ais))
 1. Configuration ([fr](https://github.com/TheOpenMedium/HAY/wiki/Configuration-Fran%C3%A7ais))
 
+\# Extras
+1. Updating HAY
+1. Launch your HAY online
+
 ### Using HAY
 > Work in progress section
+
+## Modify HAY
+> Work in progress section
+
+1. Introduction
+
+### Modify web pages
+
+### Modify the design
+
+### Modify mailing
+
+### Modify controllers
+
+### Modify entities
+
+### Modify translations
+
+### Modify tests
