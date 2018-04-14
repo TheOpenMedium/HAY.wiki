@@ -18,7 +18,7 @@ Voilà 😄 ! Votre chemin est /var/www/html !
 ### Les distributions Debian
 > Ça n'a pas été testé, et je ne suis pas sûr que ça marche, merci de me le confirmer dans les issues !
 
-Exécuter ces commandes !
+Exécutez ces commandes !
 
     # apt-get update
     # apt-get install apache2 php mariadb-server libapache2-mod-php php-mysql # MariaDB est une copie libre de MySQL après son rachat par Oracle, il est compatible à 99% avec MySQL
