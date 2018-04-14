@@ -4,7 +4,7 @@
 
 # Installation Manuelle
 ## 1. Installer le serveur web
-> Attention !!! Les chemins donnés peuvent-être différent !!! Vérifiez l'existence du dossier, si c'est pas le bon, changer le chemin (Dans mes recherches j'ai trouvé des "apache2-default" et autre, j'ai même vu des cas où y a pas de dossier, dans ce cas, c'est /var/www tout court).
+> Attention !!! Les chemins donnés peuvent-être différent !!! Vérifiez l'existence du dossier, si c'est pas le bon, changez le chemin dans les commandes (Dans mes recherches j'ai trouvé des "apache2-default" et autre, j'ai même vu des cas où y a pas de dossier, dans ce cas, c'est /var/www tout court).
 
 ### Le cas Ubuntu
 J'ai placé Ubuntu à part parce que c'est particulièrement facile !
