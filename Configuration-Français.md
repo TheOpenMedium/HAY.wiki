@@ -39,4 +39,8 @@ Vous n'avez qu'à exécuter cette ligne :
 
 > Modifiez `<directory>` par le chemin vers le dossier de HAY.
 
+Voilà ! Si vous avez ça qui s'affiche, c'est que ça marche et que vous pouvez commencer à utiliser HAY !
+
+    Created database `hay` for connection named default
+
 * [Article Suivant](https://github.com/TheOpenMedium/HAY/wiki/Accueil-Fran%C3%A7ais)
