@@ -50,6 +50,6 @@ Vous n'avez qu'à exécuter cette ligne :
 
 > Faites comme tout à l'heure !
 
-Voilà, HAY marche ! Allez voir à [http://localhost:8000/](http://localhost:8000/) !
+Voilà, HAY marche ! Allez voir à [http://localhost:8000/](http://localhost:8000/) (N’oubliez pas de lancer HAY avant !) !
 
 * [Article Suivant](https://github.com/TheOpenMedium/HAY/wiki/Accueil-Fran%C3%A7ais)
