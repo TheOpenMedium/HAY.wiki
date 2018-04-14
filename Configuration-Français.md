@@ -35,7 +35,8 @@ Vous n'avez qu'à exécuter cette ligne :
 
 > Modifiez `<php_directory>` par le chemin vers php, si vous avez choisi l'installation manuelle avec Linux, enlevez 
 > `<php_directory>` et le slash qui suis. Si vous utilisez Xampp, c'est dans le fichier `php` qui se situe dans le 
-> dossier de Xampp. Pour Mamp sur macOS, c'est `/Applications/MAMP/bin/php/php7.2.1/bin/php`.
+> dossier de Xampp. Pour Mamp sur macOS, c'est `/Applications/MAMP/bin/php/phpx.x.x/bin/`, modifiez `phpx.x.x` par votre 
+> version de php, par exemple `php7.2.1`.
 
 > Modifiez `<directory>` par le chemin vers le dossier de HAY.
 
