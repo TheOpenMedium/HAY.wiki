@@ -102,4 +102,4 @@ Pour ça, allez à `usr/share/applications` et créez un nouveau fichier avec l'
 > Modifiez <directory> par votre chemin !
 
 Rendez-vous maintenant dans votre menu comme pour lancer une application, et surprise ! Il y a une "application" HAY qui lance le serveur web ! PS: HAY est situé dans les sous-menu "Internet" et "Programmation" / "Développement".
-* [Article Suivant]()
+* [Article Suivant](https://github.com/TheOpenMedium/HAY/wiki/Configuration-Fran%C3%A7ais)
