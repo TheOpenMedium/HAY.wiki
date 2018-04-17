@@ -25,4 +25,4 @@ For this, there's two way to make it! Manually or with Xampp! What's the differe
 ## But I've already installed all that!
 If it's the case, whatever your choice, click on one link, and go to the end of the installation of one of the two environments where you'll find the instructions !
 * [Manually](https://github.com/TheOpenMedium/HAY/wiki/Manual-Installation-English)
-* [With Xampp]()
+* [With Xampp](https://github.com/TheOpenMedium/HAY/wiki/Xampp-English)
