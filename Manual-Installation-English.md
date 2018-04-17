@@ -65,7 +65,7 @@ Now, we'll use composer to install dependencies by executing this:
     $ cd /<directory>/HAY/
     $ composer install
 
-This will take a moment, But after that, Symfony is ready to use, to launch Symfony Server, write this... Why, are you looking to me like that? Why did we make all that to use a Symfony server? For a simple reason, installing PHP, MariaDB (or MySQL if you want) and Apache easily! But using a Symfony server is better! Great, Execute this now:
+This will take a moment, but after that, Symfony is ready to use, to launch Symfony Server, write this... Why, are you looking to me like that? Why did we make all that to use a Symfony server? For a simple reason, installing PHP, MariaDB (or MySQL if you want) and Apache easily! But using a Symfony server is better! Great, Execute this now:
 
     $ cd /<directory>/HAY/
     $ php bin/console server:run
