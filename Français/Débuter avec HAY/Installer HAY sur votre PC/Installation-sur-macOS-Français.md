@@ -27,7 +27,7 @@ Ah ! Si ! Juste au cas où, testez cette commande :
 
     $ git
 
-Si une liste de commande s'affiche, tout va bien ! mais si ce message s'affiche 'The "git" command requires the command line developer tools. Would you like to install the tools now?' ou quelque chose dans le genre, répondez par non, et exécutez cette commande :
+Si une liste de commande s'affiche, tout va bien ! Mais si ce message s'affiche 'The "git" command requires the command line developer tools. Would you like to install the tools now?' ou quelque chose dans le genre, répondez par non, et exécutez cette commande :
 
     # mv /usr/bin/git /usr/bin/git-system
 
