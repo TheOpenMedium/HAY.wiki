@@ -10,7 +10,7 @@
 1. [Install](https://github.com/TheOpenMedium/HAY/wiki/Installation-English)
    * [Installation on Linux](https://github.com/TheOpenMedium/HAY/wiki/Installation-on-Linux-English)
       * [Manually](https://github.com/TheOpenMedium/HAY/wiki/Manual-Installation-English)
-      * With Xampp ([fr](https://github.com/TheOpenMedium/HAY/wiki/Xampp-Fran%C3%A7ais))
+      * [With Xampp](https://github.com/TheOpenMedium/HAY/wiki/Xampp-English)
    * Installation on macOS ([fr](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-macOS-Fran%C3%A7ais))
    * Installation on Windows ([fr](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Windows-Fran%C3%A7ais))
 1. Configuration ([fr](https://github.com/TheOpenMedium/HAY/wiki/Configuration-Fran%C3%A7ais))
