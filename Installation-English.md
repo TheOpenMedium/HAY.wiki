@@ -3,5 +3,5 @@
 # Installation
 The installation of the adequate environment for HAY depends of your operating system, please follow one of these lessons:
 * [Installation on Linux](https://github.com/TheOpenMedium/HAY/wiki/Installation-on-Linux-English)
-* [Installation on macOS]()
+* [Installation on macOS](https://github.com/TheOpenMedium/HAY/wiki/Installation-on-macOS-English)
 * [Installation on Windows]()
