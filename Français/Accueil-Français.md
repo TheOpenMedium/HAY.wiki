@@ -39,4 +39,4 @@
 
 ### Modifier les traductions
 
-### Modifier les test
+### Modifier les tests
