@@ -2,7 +2,7 @@
 
 * [Previous Article](https://github.com/TheOpenMedium/HAY/wiki/Installation-on-Linux-English)
 
-# Manual Installation
+# Installation with Xampp
 ## 1. Installing the web server
 ### Download Xampp
 You can start by installing the web server (we'll install Apache here, if you want to install another web server, follow the manual installation), go [here](https://www.apachefriends.org/fr/download.html) and choose the most recent version (warning, the most recent version when I write these lines is in the bottom of the list, then, look carefully to the version number)!
