@@ -78,7 +78,7 @@ Alors, vous n'avez pas réussi, sinon, si vous avez une longue liste de commande
 ## 3. Installer Git
 Ehh... devinez quoi ! ON VA DEVOIR TÉLÉCHARGER UN TRUC ! OUAIS ! C'est [ici](https://git-scm.com/download/win) (sauf si vous avez déjà git... ce qui est probable) ! Ce que vous venez de télécharger c'est Git, sur ce quoi ce site web est basé. C'est une sorte d'application qui permet à plusieurs personnes de travailler sur un projet et à d'autre de pouvoir l'utiliser sans gêner les autres... Génial, non ?
 
-Bon, bah vous savez comment on installe une application. Je vous conseille de ne rien cocher quand on vous en donne l'occasion, puis de laisser tout le reste par défaut, sauf quand on vous dit "Configuring the terminal emulator to use with Git Bash" où vous choisissez "Use Windows' default console window" !
+Bon, bah vous savez comment on installe une application. Je vous conseille de ne rien cocher quand on vous en donne l'occasion, puis de laisser tout le reste par défaut, sauf quand on vous dit "Configuring the terminal emulator to use with Git Bash" où je vous conseille de choisir "Use Windows' default console window" !
 
 Voilà, Git est installé, pour le vérifier, ouvrez l'Invite de commandes (pensez à le redémarrer si il est déjà ouvert) en appuyant sur votre touche "Windows" puis en tapant "cmd", ensuite, écrivez "git" si vous avez ça qui s'affiche :
 
