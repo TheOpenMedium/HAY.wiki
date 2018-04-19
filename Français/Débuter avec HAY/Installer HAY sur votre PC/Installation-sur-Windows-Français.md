@@ -65,7 +65,7 @@ Bien ! Maintenant, on va installer Composer, pour ça, téléchargez-le [ici](ht
 
 > Si ce chemin vous est déjà proposé, alors vous n'avez rien à faire 😜 !
 
-> Si vous avez déjà PHP installé par un autre moyen... SURTOUT ne choisissez pas ce PHP, car si la version en question est trop datée, eh bah, ça ne marchera pas ! 
+> Si vous avez déjà PHP installé par un autre moyen... SURTOUT ne choisissez pas ce PHP, car si la version en question est trop datée, eh bah, ça ne marchera pas ! Si votre version est à jour, c'est à vos risques et périls !
 
 Pour le proxy, faites ce qui vous chante, mais c'est inutile pour un utilisateur lambda.
 
