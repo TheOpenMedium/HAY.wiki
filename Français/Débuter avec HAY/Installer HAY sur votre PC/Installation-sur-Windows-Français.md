@@ -11,7 +11,7 @@ Pour ça, lancez l'installateur ! Puis, suivez les étapes, je vous conseille au
 > PS: Vous n'avez besoin d'installer que les composants "Apache", "MySQL" et "PHP", tout les autres sont superflus, je vous conseille néanmoins d'installer "phpMyAdmin" pour vous permettre d'accéder à votre base de donnée facilement !
 
 ### Lancer Xampp
-Pour cela, c'est très simple, lancez l'application et appuyer sur le bouton "start" pour les modules suivant : "Apache" et "MySQL" ! Voilà ! Pour vérifier votre installation, c'est [ici](http://localhost/) ! Si vous avez un problème, nous vous aiderons avec plaisir dans le wiki !
+Pour cela, c'est très simple, lancez l'application et appuyer sur le bouton "start" pour les modules suivant : "Apache" et "MySQL" ! Voilà ! Pour vérifier votre installation, c'est [ici](http://localhost/) ! Si vous avez un problème, nous vous aiderons avec plaisir dans les issues !
 ### La FAP (Foire aux problèmes... Bah à quoi vous pensiez 😏 ?)
 * "Error: Apache shutdown unexpectedly." lors du premier lancement
 
