@@ -1,4 +1,4 @@
-> In case of problem through the installation, open an issue !
+> In case of problem through the installation, open an issue!
 
 * [Previous Article](https://github.com/TheOpenMedium/HAY/wiki/Installation-on-Linux-English)
 
