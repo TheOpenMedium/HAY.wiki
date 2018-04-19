@@ -53,7 +53,6 @@ Pour les modifiez en, respectivement, ceci :
 
 Même si la dernière ligne était différente, modifiez là comme je vous l'ai donné.
 
-
 Voilà, ça devrait marcher ! Pfiouh ! Mais vous devrez utiliser l'adresse localhost:8080 à la place de localhost tout court...
 
 ## 2. Installer Composer
