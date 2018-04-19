@@ -1,4 +1,4 @@
-> En cas de problème pendant l'installation, ouvrez une issue !
+> En cas de problème pendant l'installation, ouvrez une issue!
 
 * [Article Précédent](https://github.com/TheOpenMedium/HAY/wiki/Installation-sur-Linux-Fran%C3%A7ais)
 
