@@ -96,7 +96,7 @@ Now, we'll use composer to install dependencies by executing this in the termina
     cd C:\xampp/htdocs/HAY/
     composer install
 
-This will take a moment, but after that, Symfony is ready to use, to launch Symfony Server, write this... Why, are you looking to me like that? Why did we make all that to use a Symfony server? For a simple reason, installing PHP, MySQL and Apache easily! But using a Symfony server is better! Great, Execute this now:
+This will take a moment, but after that, Symfony is ready to use, to launch Symfony Server, write this... Why, are you looking to me like that? Why did we make all that to use a Symfony server? For a simple reason, installing PHP, MySQL and Apache easily! But using a Symfony server is better! Great, execute this now:
 
     cd C:\xampp/php/
     php.exe ../htdocs/HAY/bin/console server:run
