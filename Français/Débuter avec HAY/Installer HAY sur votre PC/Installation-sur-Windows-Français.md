@@ -74,7 +74,7 @@ Voilà, composer est installé, pour le vérifier, ouvrez l'Invite de commandes 
 > 'composer' n’est pas reconnu en tant que commande interne
 > ou externe, un programme exécutable ou un fichier de commandes.
 
-Alors, vous n'avez pas réussi, si non, si vous avez une longue liste de commandes... alors, bingo 😄 !
+Alors, vous n'avez pas réussi, sinon, si vous avez une longue liste de commandes... alors, bingo 😄 !
 ## 3. Installer Git
 Ehh... devinez quoi ! ON VA DEVOIR TÉLÉCHARGER UN TRUC ! OUAIS ! C'est [ici](https://git-scm.com/download/win) (sauf si vous avez déjà git... ce qui est probable) ! Ce que vous venez de télécharger c'est git, sur ce quoi ce site web est basé. C'est une sorte d'application qui permet à plusieurs personnes de travailler sur un projet et à d'autre de pouvoir l'utiliser sans gêner les autres... Génial, non ?
 
