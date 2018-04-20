@@ -18,7 +18,7 @@ Nous allons faire quelques modification dans cette ligne, car cette ligne est d'
 Cette suite de caractère indique en quel utilisateur vous allez vous connecter, car, oui, vous pouvez vous y connecter avec plusieurs utilisateurs différents qui auront des niveaux d'accès différents. Mais, HAY a besoin d'être omnipotent, donc vous devrez vous connecter avec l'utilisateur administrateur qui s'appelle `root`. Donc, modifiez `db_user` par `root`.
 
 ### `db_password`
-Cette suite de caractère vous demande votre mot de passe. Si, vous n'avez pas mis de mot de passe ou que vous avez installé avec Xampp, supprimez cette séquence de caractère et les deux points `:` qui la précède. Si vous avez installé avec Mamp, remplacez cette séquence par `root`. Sinon, remplacez par votre mot de passe.
+Cette suite de caractère vous demande votre mot de passe. Si, vous n'avez pas mis de mot de passe (avec l'installation manuelle) ou que vous avez installé avec Xampp, supprimez cette séquence de caractère et les deux points `:` qui la précède. Si vous avez installé avec Mamp, remplacez cette séquence par `root`. Sinon, remplacez par votre mot de passe.
 
 ### `127.0.0.1:3306`
 `127.0.0.1` veut dire... `localhost`... Oui, oui, celui de votre serveur web 😄 ! Et `3306` est un port spécial de `localhost` qui va vous permettre d'accéder à la base de donnée. Vous pouvez essayez d'aller à [http://localhost:3306/](http://localhost:3306/), mais ça vous affichera une suite de caractère incompréhensible. Ne touchez pas à cette ligne.
