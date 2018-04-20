@@ -77,4 +77,4 @@ To do that, go to `usr/share/applications` and create a new file with the `.desk
 > If you want to launch Xampp instead of the Symfony server, change Exec with this command `/opt/lampp/lampp start`, Path with `/opt/lampp`, Icon to the path of a Xampp icon that you can download [here](https://d16zszyyqlzz6z.cloudfront.net/images/favicon-18f9bd42.png).
 
 Go now to your start menu to launch it like an application, and surprise! There's a HAY "application" that launch the Symfony web server! Note: HAY is in the submenus "Internet" / "Network" and "Programming" / "Development".
-* [Following Article]()
+* [Following Article](https://github.com/TheOpenMedium/HAY/wiki/Configuration-English)
