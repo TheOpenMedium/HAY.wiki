@@ -102,4 +102,4 @@ To do that, go to `usr/share/applications` and create a new file with the `.desk
 > Modify \<directory\> by your path!
 
 Go now to your start menu to launch it like an application, and surprise! There's a HAY "application" that launch the Symfony web server! Note: HAY is in the submenus "Internet" / "Network" and "Programming" / "Development".
-* [Following Article]()
+* [Following Article](https://github.com/TheOpenMedium/HAY/wiki/Configuration-English)
