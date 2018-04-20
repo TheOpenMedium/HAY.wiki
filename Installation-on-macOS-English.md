@@ -54,4 +54,4 @@ Great, if you have no error, Symfony work! For stopping it, do `ctrl + c`. Else,
 
 > You can also go to [localhost:8000/](http://localhost:8000/) to see the project, but you'll have a beautiful exception! Why? Because, we didn't have configured Symfony yet, we'll see that now!
 
-* [Following Article]()
+* [Following Article](https://github.com/TheOpenMedium/HAY/wiki/Configuration-English)
