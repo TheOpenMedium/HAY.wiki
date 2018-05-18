@@ -29,7 +29,7 @@ Voilà 😄 ! Votre chemin est /var/www/html !
 ### Les distributions RedHat
 > Attention ! Si votre machine s'appelle "localhost" changez son nom par cette commande `# hostnamectl set-hostname <nom_machine>`
 
-    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysqlnd php-pdo php-json
+    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysqlnd php-pdo php-json php-xml
     # systemctl start mysqld.service && mysql_secure_installation # Pas obligatoire mais conseillé pour des raisons de sécurité !
     # systemctl start php-fpm.service
     # systemctl restart httpd.service
