@@ -29,8 +29,8 @@ Great 😄! Your path is /var/www/html !
 ### RedHat's distributions
 > Warning! If your PC's name is "localhost" change his name with this command `# hostnamectl set-hostname <pc_name>`
 
-    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysqlnd php-pdo
-    $ mysql_secure_installation # Not obligatory, but preferred for security reasons!
+    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysqlnd php-pdo php-json
+    # systemctl start mysqld.service && mysql_secure_installation # Not obligatory, but preferred for security reasons!
     # systemctl start php-fpm.service
     # systemctl restart httpd.service
 
