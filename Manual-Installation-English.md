@@ -10,7 +10,7 @@
 I've placed Ubuntu apart, because it's really easy!
 
     # apt-get update
-    # apt-get install lamp-server^
+    # apt-get install lamp-server^ zip php-xml
 
 Trick : You can change the password of your root user (of the database) with `# /usr/bin/mysqladmin -u root password 'your-new-password'`!
 
