@@ -34,6 +34,8 @@ Great 😄! Your path is /var/www/html !
     # systemctl start php-fpm.service
     # systemctl restart httpd.service
 
+> If `systemctl start mysqld.service` didn't work, try `systemctl start mariadb.service`.
+
 Great 😄! Your path is /var/www/html !
 ### Slackware's distribution
 > This section is empty, we didn't find an official documentation of Slackware, if you now how to install the web server yourself, do it and it will be nice to help us complete this section! Else, we advice you to install Xampp or to find a tutorial!
