@@ -88,7 +88,7 @@ Alors, vous n'avez pas réussi, si non, si vous avez une longue liste de command
 ## 4. Télécharger le projet
 Pour ça, ouvrez votre l'Invite de commandes en appuyant sur votre touche "Windows" puis en tapant "cmd". Enfin, copiez ces commandes :
 
-    cd C:\xampp/htdocs/ # Changer C:\xampp par votre chemin si vous n'avez pas utilisé celui par défaut !
+    cd C:\xampp/htdocs/ # Changez C:\xampp par votre chemin si vous n'avez pas utilisé celui par défaut !
     git clone https://github.com/TheOpenMedium/HAY.git
 
 C'est tout 😄 !
