@@ -11,8 +11,11 @@ I've placed Ubuntu apart, because it's really easy!
 
     # apt-get update
     # apt-get install lamp-server^ zip php-xml
+    # systemctl start mysqld.service && mysql_secure_installation # Not obligatory, but preferred for security reasons!
+    # systemctl start php-fpm.service
+    # systemctl restart httpd.service
 
-Trick : You can change the password of your root user (of the database) with `# /usr/bin/mysqladmin -u root password 'your-new-password'`!
+> If `systemctl start mysqld.service` didn't work, try `systemctl start mariadb.service`.
 
 Great 😄! Your path is /var/www/html !
 ### Debians distributions
@@ -22,8 +25,11 @@ Execute these commands !
 
     # apt-get update
     # apt-get install apache2 php mariadb-server libapache2-mod-php php-mysql # MariaDB is a Free fork of MySQL after this last one was buy by Oracle, it's 99% compatible with MySQL
+    # systemctl start mysqld.service && mysql_secure_installation # Not obligatory, but preferred for security reasons!
+    # systemctl start php-fpm.service
+    # systemctl restart httpd.service
 
-Trick : You can change the password of your root user (of the database) with `# /usr/bin/mysqladmin -u root password 'your-new-password'`!
+> If `systemctl start mysqld.service` didn't work, try `systemctl start mariadb.service`.
 
 Great 😄! Your path is /var/www/html !
 ### RedHats distributions
