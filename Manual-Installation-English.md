@@ -86,7 +86,7 @@ Great, if you have no error, Symfony work! For stopping it, do `ctrl + c`. Else,
 > Add your tips by opening an issue 👍!
 
 ### Launch the web server when the computer starts
-> Tested only on Fedora, but normally, it's the same UNIX commands, then it will not cause problems. Please confirm it by opening an issue to delete this message.
+> Tested only on Ubuntu and Fedora, but normally, it's the same UNIX commands, then it will not cause problems. Please confirm it by opening an issue to delete this message.
 
 Execute these commands:
 
