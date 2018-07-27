@@ -84,12 +84,12 @@ Great, if you have no error, Symfony work! For stopping it, do `ctrl + c`. Else,
 
 Execute these commands:
 
-    # systemctl enable httpd.service
+    # systemctl enable httpd.service # Can also be apache2.service or www-data.service
     # systemctl enable mariadb.service # Or mysql.service if your using MySQL like in the case of Ubuntu
 
 That's all!
 ### Creating a shortcut in start menu
-To do that, go to `usr/share/applications` and create a new file with the `.desktop` extension and edit it to copy these lines:
+To do that, go to `/usr/share/applications` and create a new file with the `.desktop` extension and edit it to copy these lines:
 
     [Desktop Entry]
     Categories=Network;Development;
