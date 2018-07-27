@@ -80,16 +80,16 @@ Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl
 > Ajoutez vos astuces en ouvrant une issue 👍 !
 
 ### Lancer le serveur web au démarrage
-> Testé uniquement sous Fedora, mais étant donné que ce sont des commandes UNIX, ça ne devrais pas poser de problèmes. Veuillez nous le confirmer en ouvrant une issue pour supprimer ce message.
+> Testé uniquement sous Ubuntu et Fedora, mais étant donné que ce sont des commandes UNIX, ça ne devrais pas poser de problèmes. Veuillez nous le confirmer en ouvrant une issue pour supprimer ce message.
 
 Exécutez ces commandes :
 
-    # systemctl enable httpd.service
+    # systemctl enable httpd.service # Can also be apache2.service or www-data.service
     # systemctl enable mariadb.service # Ou mysql.service si vous avez MySQL d'installé comme avec le cas d'Ubuntu
 
 C'est tout !
 ### Vous pouvez créer un raccourcis pour lancer le serveur web !
-Pour ça, allez à `usr/share/applications` et créez un nouveau fichier avec l'extension `.desktop` et éditez-le pour copier ces lignes :
+Pour ça, allez à `/usr/share/applications` et créez un nouveau fichier avec l'extension `.desktop` et éditez-le pour copier ces lignes :
 
     [Desktop Entry]
     Categories=Network;Development;
