@@ -34,7 +34,7 @@ Vous n'avez qu'à exécuter cette ligne :
 > Si vous êtes sous Windows, enlevez les crochets, sinon, supprimez `[.exe]`.
 
 > Modifiez `<php_directory>` par le chemin vers php, si vous avez choisi l'installation manuelle avec Linux, enlevez 
-> `<php_directory>` et le slash qui suis. Si vous utilisez Xampp, c'est dans le fichier `php` qui se situe dans le 
+> `<php_directory>` et le slash qui suis. Si vous utilisez Xampp, c'est dans le dossier `php` qui se situe dans le 
 > dossier de Xampp. Pour Mamp sur macOS, c'est `/Applications/MAMP/bin/php/phpx.x.x/bin/`, modifiez `phpx.x.x` par votre 
 > version de php, par exemple `php7.2.1`.
 
