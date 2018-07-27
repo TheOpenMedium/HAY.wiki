@@ -15,7 +15,7 @@ I've placed Ubuntu apart, because it's really easy!
 Trick : You can change the password of your root user (of the database) with `# /usr/bin/mysqladmin -u root password 'your-new-password'`!
 
 Great 😄! Your path is /var/www/html !
-### Debian's distributions
+### Debians distributions
 > This was not tested, and I'm not sure if it's working, please confirm it in the issues !
 
 Execute these commands !
@@ -26,7 +26,7 @@ Execute these commands !
 Trick : You can change the password of your root user (of the database) with `# /usr/bin/mysqladmin -u root password 'your-new-password'`!
 
 Great 😄! Your path is /var/www/html !
-### RedHat's distributions
+### RedHats distributions
 > Warning! If your PC's name is "localhost" change his name with this command `# hostnamectl set-hostname <pc_name>`
 
     # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysqlnd php-pdo php-json php-xml
@@ -37,7 +37,7 @@ Great 😄! Your path is /var/www/html !
 > If `systemctl start mysqld.service` didn't work, try `systemctl start mariadb.service`.
 
 Great 😄! Your path is /var/www/html !
-### Slackware's distribution
+### Slackwares distribution
 > This section is empty, we didn't find an official documentation of Slackware, if you now how to install the web server yourself, do it and it will be nice to help us complete this section! Else, we advice you to install Xampp or to find a tutorial!
 
 ### Other distributions
