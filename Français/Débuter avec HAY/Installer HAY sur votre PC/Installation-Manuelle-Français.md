@@ -84,7 +84,7 @@ Bien, si vous n'avez aucune erreur, Symfony marche ! Pour l'arrêter tapez `ctrl
 
 Exécutez ces commandes :
 
-    # systemctl enable httpd.service # Can also be apache2.service or www-data.service
+    # systemctl enable httpd.service # Peut aussi être apache2.service ou www-data.service
     # systemctl enable mariadb.service # Ou mysql.service si vous avez MySQL d'installé comme avec le cas d'Ubuntu
 
 C'est tout !
