@@ -10,7 +10,7 @@
 J'ai placé Ubuntu à part parce que c'est particulièrement facile !
 
     # apt-get update
-    # apt-get install lamp-server^ zip php-xml
+    # apt-get install lamp-server^ zip php-xml php-mbstring php-gd
 
 Astuce : Vous pouvez changer le mot de passe de votre root grâce à `# /usr/bin/mysqladmin -u root password 'votre-nouveau-mot-de-passe'` !
 
@@ -21,7 +21,7 @@ Voilà 😄 ! Votre chemin est /var/www/html !
 Exécutez ces commandes !
 
     # apt-get update
-    # apt-get install apache2 php mariadb-server libapache2-mod-php php-mysql # MariaDB est une copie libre de MySQL après son rachat par Oracle, il est compatible à 99% avec MySQL
+    # apt-get install apache2 php mariadb-server libapache2-mod-php php-mysql php-mbstring php-gd # MariaDB est une copie libre de MySQL après son rachat par Oracle, il est compatible à 99% avec MySQL
 
 Astuce : Vous pouvez changer le mot de passe de votre root grâce à `# /usr/bin/mysqladmin -u root password 'votre-nouveau-mot-de-passe'` !
 
@@ -29,7 +29,7 @@ Voilà 😄 ! Votre chemin est /var/www/html !
 ### Les distributions RedHat
 > Attention ! Si votre machine s'appelle "localhost" changez son nom par cette commande `# hostnamectl set-hostname <nom_machine>`
 
-    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysqlnd php-pdo php-json php-xml
+    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysqlnd php-pdo php-json php-xml php-mbstring php-gd
     # systemctl start mysqld.service && mysql_secure_installation # Pas obligatoire mais conseillé pour des raisons de sécurité !
     # systemctl start php-fpm.service
     # systemctl restart httpd.service
