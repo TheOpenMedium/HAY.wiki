@@ -10,7 +10,7 @@
 I've placed Ubuntu apart, because it's really easy!
 
     # apt-get update
-    # apt-get install lamp-server^ zip php-xml
+    # apt-get install lamp-server^ zip php-xml php-mbstring php-gd
     # systemctl start mysqld.service && mysql_secure_installation # Not obligatory, but preferred for security reasons!
     # systemctl start php-fpm.service
     # systemctl restart httpd.service
@@ -24,7 +24,7 @@ Great 😄! Your path is /var/www/html !
 Execute these commands !
 
     # apt-get update
-    # apt-get install apache2 php mariadb-server libapache2-mod-php php-mysql # MariaDB is a Free fork of MySQL after this last one was buy by Oracle, it's 99% compatible with MySQL
+    # apt-get install apache2 php mariadb-server libapache2-mod-php php-mysql php-mbstring php-gd # MariaDB is a Free fork of MySQL after this last one was buy by Oracle, it's 99% compatible with MySQL
     # systemctl start mysqld.service && mysql_secure_installation # Not obligatory, but preferred for security reasons!
     # systemctl start php-fpm.service
     # systemctl restart httpd.service
@@ -35,7 +35,7 @@ Great 😄! Your path is /var/www/html !
 ### RedHats distributions
 > Warning! If your PC's name is "localhost" change his name with this command `# hostnamectl set-hostname <pc_name>`
 
-    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysqlnd php-pdo php-json php-xml
+    # dnf install httpd-manual mariadb-server php-common php-cli php-fpm php php-embedded php-mysqlnd php-pdo php-json php-xml php-mbstring php-gd
     # systemctl start mysqld.service && mysql_secure_installation # Not obligatory, but preferred for security reasons!
     # systemctl start php-fpm.service
     # systemctl restart httpd.service
